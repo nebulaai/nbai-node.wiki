@@ -152,8 +152,35 @@ Optionally you can install as an executable:
 ```
 sudo make install
 ```
+# Solo Mining
 
-## Mining With Mining Pool
+## Generate your wallet 
+
+http://wallet.nbai.io
+
+[Warning] Please remember your public key and save your keystore safely
+
+## Running a node local
+
+* In Ubuntu
+Download nbai node here
+
+https://github.com/nebulaai/nbai-node/releases 
+Start a localhost
+```
+chmod 755 gnbai_ubuntu_16.04LTS
+./gnbai_ubuntu_16.04LTS -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase 8b834b05f86a25438
+```
+## Run ethminer in solo mode
+
+Download etherminer most recent release here
+
+https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
+```
+./ethminer -U -P  http://127.0.0.1:8081
+```
+
+# Mining With Mining Pool
 Using http://aegispool.org as a sampple
 
 ##  Download etherminer most recent release here
@@ -161,6 +188,7 @@ Using http://aegispool.org as a sampple
 https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
 ```
 ##  Generate your wallet 
+
 http://wallet.nbai.io
 
 [Warning] Please remember your public key and save your keystore safely
