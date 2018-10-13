@@ -107,17 +107,19 @@ export PATH=/usr/local/cuda-9.0/bin:$PATH
 
 export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib64:$LD_LIBRARY_PATH
 ```
+
 For AMD, download the latest diver manually and/or use
+
 ```
 sudo apt-get install opencl-amdgpu-pro-icd
 ```
 First, make sure the required packages on your system exist.
+
 ```
 apt-get install cmake git mesa-common-dev
 ```
-    The mesa-common-dev fixes most build failures.
-
-    Now download the latest version from GitHub into a new folder:
+The mesa-common-dev fixes most build failures.
+Now download the latest version from GitHub into a new folder:
 ```
 mkdir ~/ethminer; 
 cd ~/ethminer
