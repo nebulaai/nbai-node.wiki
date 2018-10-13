@@ -1,4 +1,4 @@
-# CPU Mining with Gnbai
+# CPU Mining with GNBAI
 
 At Frontier, the first release of NBAI, you'll just need a) a GPU and b) an NBAI client, gnbai. CPU mining will be possible but too inefficient to hold any value.
 
