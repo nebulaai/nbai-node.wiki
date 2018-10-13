@@ -169,7 +169,7 @@ https://github.com/nebulaai/nbai-node/releases
 Start a localhost
 ```
 chmod 755 gnbai_ubuntu_16.04LTS
-./gnbai_ubuntu_16.04LTS -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase 8b834b05f86a25438
+./gnbai_ubuntu_16.04LTS -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
 ```
 ## Run ethminer in solo mode
 
