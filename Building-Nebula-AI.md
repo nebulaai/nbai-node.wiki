@@ -8,7 +8,6 @@ sudo mv go /usr/local
 sudo vim ~/.profile
 
 ~/.profile
-
   
 # set PATH so it includes user's private bin directories
 PATH="$HOME/bin:$HOME/.local/bin:$PATH"
@@ -23,7 +22,7 @@ Building Geth (command line client)
 
 Clone the repository to a directory of your choosing:
 ```
-        https://github.com/nebulaai/nbai-node.git
+https://github.com/nebulaai/nbai-node.git
 ```
 Finally, build the gnbai program using the following command.
 ```
