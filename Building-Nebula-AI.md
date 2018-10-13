@@ -16,7 +16,7 @@ $ go version
 go version go1.10.2 linux/amd64
 ```
 # Building from source
-Building Geth (command line client)
+Building Gnbai (command line client)
 
 Clone the repository to a directory of your choosing:
 ```
