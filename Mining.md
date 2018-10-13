@@ -1,4 +1,4 @@
-# CPU Mining with GNBAI
+# CPU Mining with Gnbai
 
 At Frontier, the first release of NBAI, you'll just need a) a GPU and b) an NBAI client, gnbai. CPU mining will be possible but too inefficient to hold any value.
 
@@ -143,6 +143,7 @@ cd build
 sudo cmake .. -DETHASHCUDA=ON -DETHASHCL=OFF
 sudo cmake --build .
 ```
+
 Optionally you can install as an executable:
 ```
 sudo make install
