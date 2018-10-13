@@ -166,6 +166,7 @@ http://wallet.nbai.io
 Download nbai node here
 
 https://github.com/nebulaai/nbai-node/releases 
+
 Start a localhost
 ```
 chmod 755 gnbai_ubuntu_16.04LTS
@@ -181,18 +182,20 @@ https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
 ```
 
 # Mining With Mining Pool
-Using http://aegispool.org as a sampple
 
-##  Download etherminer most recent release here
-```
-https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
-```
+Using http://aegispool.org as an example
+
+
 ##  Generate your wallet 
 
 http://wallet.nbai.io
 
 [Warning] Please remember your public key and save your keystore safely
 
+##  Download etherminer most recent release here
+```
+https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
+```
 Linux:
 ```
 ./ethminer -U -P stratum1+tcp://<your public key start with 0x>@aegispool.org:8008
