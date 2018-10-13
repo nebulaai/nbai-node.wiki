@@ -98,48 +98,52 @@ Mining success depends on the set block difficulty. Block difficulty dynamically
 First, install the required drivers for your video card:
 
 For NVidia, use:
+```
+sudo apt install cuda-9-0
 
-        sudo apt install cuda-9-0
+vim .bashrc
 
-        vim .bashrc
+export PATH=/usr/local/cuda-9.0/bin:$PATH
 
-        export PATH=/usr/local/cuda-9.0/bin:$PATH
-
-        export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib64:$LD_LIBRARY_PATH
-
+export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib64:$LD_LIBRARY_PATH
+```
 For AMD, download the latest diver manually and/or use
-
-        sudo apt-get install opencl-amdgpu-pro-icd
-
+```
+sudo apt-get install opencl-amdgpu-pro-icd
+```
 First, make sure the required packages on your system exist.
-
-    apt-get install cmake git mesa-common-dev
-
+```
+apt-get install cmake git mesa-common-dev
+```
     The mesa-common-dev fixes most build failures.
 
     Now download the latest version from GitHub into a new folder:
+```
+mkdir ~/ethminer; 
+cd ~/ethminer
+git clone https://github.com/ethereum-mining/ethminer .
 
-    mkdir ~/ethminer; cd ~/ethminer
-    git clone https://github.com/ethereum-mining/ethminer .
-
+```
 Finally, build it (command's take some time, so be patient):
 
 For AMD, use:
-        git submodule update --init --recursive
-        mkdir build; cd build
-        cmake ..
-        cmake --build .
-
+```
+git submodule update --init --recursive
+mkdir build; 
+cd build
+cmake ..
+cmake --build .
+```
 For NVidia, CUDA needs to be manually enabled:
+···
+git submodule update --init --recursive
+mkdir build
 
-        git submodule update --init --recursive
-        mkdir build
-
-        cd build
-        sudo cmake .. -DETHASHCUDA=ON -DETHASHCL=OFF
-
-        sudo cmake --build .
-
+cd build
+sudo cmake .. -DETHASHCUDA=ON -DETHASHCL=OFF
+sudo cmake --build .
+```
 Optionally you can install as an executable:
-
-    sudo make install
+```
+sudo make install
+```
