@@ -8,27 +8,24 @@ The C++ implementation of NBAI also offers a GPU miner, both as part of Eth (its
 
 NOTE: Ensure your blockchain is fully synchronised with the main chain before starting to mine, otherwise you will not be mining on the main chain.
 
-When you start up your NBAI node with gnbai it is not mining by default. To start it in mining mode, you use the --mine command line option. The -minerthreads parameter can be used to set the number parallel mining threads (defaulting to the total number of processor cores).
+When you start up your NBAI node with gnbai it is not mining by default. To start it in mining mode, you use the _--mine_ command line option. The _-minerthreads_ parameter can be used to set the number parallel mining threads (defaulting to the total number of processor cores).
 
-
-        gnbai --mine --minerthreads=4
-
+```
+ gnbai --mine --minerthreads=4
+```
 You can also start and stop CPU mining at runtime using the console. miner.start takes an optional parameter for the number of miner threads.
 
-
-        > miner.start(8)
-
-        true
-
-        > miner.stop()
-
-        true
-
+```
+> miner.start(8)
+true
+> miner.stop()
+true
+```
 Note that mining for real ether only makes sense if you are in sync with the network (since you mine on top of the consensus block). Therefore the eth blockchain downloader/synchroniser will delay mining until syncing is complete, and after that mining automatically starts unless you cancel your intention with miner.stop().
 
-In order to earn ether you must have your nbaibase (or coinbase) address set. This nbaibase defaults to your primary account. If you don't have an nbaibase address, then gnbai --mine will not start up.
+In order to earn ether you must have your _nbaibase_ (or coinbase) address set. This nbaibase defaults to your primary account. If you don't have an _nbaibase_ address, then _gnbai --mine_ will not start up.
 
-You can set your nbaibase on the command line:
+You can set your _nbaibase_ on the command line:
 
 
         gnbai --nbaibase 1 --mine  2>> gnbai.log // 1 is index: second account by creation order OR
