@@ -27,31 +27,30 @@ In order to earn ether you must have your _nbaibase_ (or coinbase) address set. 
 
 You can set your _nbaibase_ on the command line:
 
-
-        gnbai --nbaibase 1 --mine  2>> gnbai.log // 1 is index: second account by creation order OR
-
-        gnbai --nbaibase '0xa4d8e9cae4d04b093aac82e6cd355b6b963fb7ff' --mine 2>> gnbai.log
-
+```
+gnbai --nbaibase 1 --mine  2>> gnbai.log // 1 is index: second account by creation order OR
+gnbai --nbaibase '0xa4d8e9cae4d04b093aac82e6cd355b6b963fb7ff' --mine 2>> gnbai.log
+```
 You can reset your nbaibase on the console too:
 
-
-        miner.setnbaibase(eth.accounts[2])
-
+```
+miner.setnbaibase(eth.accounts[2])
+```
 Note that your nbaibase does not need to be an address of a local account, just an existing one.
 
 There is an option to add extra Data (32 bytes only) to your mined blocks. By convention this is interpreted as a unicode string, so you can set your short vanity tag.
 
-
-        miner.setExtra("0")
-
+```
+miner.setExtra("0")
+```
 See also this proposal
 
 You can check your hashrate with miner.hashrate, the result is in H/s (Hash operations per second).
 
-···
+```
 > miner.hashrate
 712000
-···
+```
 After you successfully mined some blocks, you can check the ether balance of your nbaibase account. Now assuming your nbaibase is a local account:
 
 > eth.getBalance(eth.coinbase).toNumber();
@@ -66,7 +65,7 @@ Password
 true
 
 You can check which blocks are mined by a particular miner (address) with the following code snippet on the console:
-···
+```
 function minedBlocks(lastn, addr) {
   addrs = [];
   if (!addr) {
@@ -86,7 +85,8 @@ function minedBlocks(lastn, addr) {
 // (more precisely blocks the mining reward for which is sent to your coinbase).   
 minedBlocks(1000, eth.coinbase);
 //[352708, 352655, 352559]
-···
+```
+
 Note that it will happen often that you find a block yet it never makes it to the canonical chain. This means when you locally include your mined block, the current state will show the mining reward credited to your account, however, after a while, the better chain is discovered and we switch to a chain in which your block is not included and therefore no mining reward is credited. Therefore it is quite possible that as a miner monitoring their coinbase balance will find that it may fluctuate quite a bit.
 
 The logs show locally mined blocks confirmed after 5 blocks. At the moment you may find it easier and faster to generate the list of your mined blocks from these logs.
