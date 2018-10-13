@@ -152,3 +152,24 @@ Optionally you can install as an executable:
 ```
 sudo make install
 ```
+
+## Mining With Mining Pool
+Using http://aegispool.org as a sampple
+
+1. Down load etherminer most recent release here
+```
+https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
+```
+##  Generate your wallet 
+http://wallet.nbai.io
+
+[Warning] Please remember your public key and save your keystore safely
+
+```
+./ethminer -U -P stratum1+tcp://<your public key start with 0x>@aegispool.org:8008
+```
+## Check your mining account
+
+```
+http://aegispool.org/#/account/<your public key start with 0x>
+```
