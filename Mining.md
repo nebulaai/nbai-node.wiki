@@ -135,7 +135,8 @@ cmake ..
 cmake --build .
 ```
 For NVidia, CUDA needs to be manually enabled:
-···
+
+```
 git submodule update --init --recursive
 mkdir build
 
@@ -145,6 +146,7 @@ sudo cmake --build .
 ```
 
 Optionally you can install as an executable:
+
 ```
 sudo make install
 ```
