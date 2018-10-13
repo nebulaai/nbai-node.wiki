@@ -156,7 +156,7 @@ sudo make install
 ## Mining With Mining Pool
 Using http://aegispool.org as a sampple
 
-##  Down load etherminer most recent release here
+##  Download etherminer most recent release here
 ```
 https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
 ```
@@ -165,6 +165,7 @@ http://wallet.nbai.io
 
 [Warning] Please remember your public key and save your keystore safely
 
+Linux:
 ```
 ./ethminer -U -P stratum1+tcp://<your public key start with 0x>@aegispool.org:8008
 ```
