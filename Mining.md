@@ -165,7 +165,7 @@ Download nbai node here
 
 https://github.com/nebulaai/nbai-node/releases 
 
-* In windows
+## In windows
 
 Download gnbai_windows_10.exe
 
@@ -189,7 +189,7 @@ c:\user\nbai\bin> ethminer.exe  http://127.0.0.1:8081
 ```
 
 
-* In Ubuntu
+## Ubuntu 16.04
 
 Start a localhost
 
