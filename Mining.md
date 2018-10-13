@@ -10,7 +10,7 @@ NOTE: Ensure your blockchain is fully synchronised with the main chain before st
 
 When you start up your NBAI node with gnbai it is not mining by default. To start it in mining mode, you use the --mine command line option. The -minerthreads parameter can be used to set the number parallel mining threads (defaulting to the total number of processor cores).
 
-gnbai --mine --minerthreads=4
+_gnbai --mine --minerthreads=4_
 
 You can also start and stop CPU mining at runtime using the console. miner.start takes an optional parameter for the number of miner threads.
 
