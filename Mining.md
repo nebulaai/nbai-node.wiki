@@ -81,7 +81,6 @@ In order to spend your earnings you will need to have this account unlocked.
         > personal.unlockAccount(eth.coinbase)
 
         Password
-
         true
 
 You can check which blocks are mined by a particular miner (address) with the following code snippet on the console:
@@ -124,9 +123,9 @@ For NVidia, use:
 
         export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib64:$LD_LIBRARY_PATH
 
-        For AMD, download the latest diver manually and/or use
+For AMD, download the latest diver manually and/or use
 
-        apt-get install opencl-amdgpu-pro-icd
+        sudo apt-get install opencl-amdgpu-pro-icd
 
 First, make sure the required packages on your system exist.
 
@@ -141,13 +140,13 @@ First, make sure the required packages on your system exist.
 
 Finally, build it (command's take some time, so be patient):
 
-        For AMD, use:
+For AMD, use:
         git submodule update --init --recursive
         mkdir build; cd build
         cmake ..
         cmake --build .
 
-        For NVidia, CUDA needs to be manually enabled:
+For NVidia, CUDA needs to be manually enabled:
 
         git submodule update --init --recursive
         mkdir build
