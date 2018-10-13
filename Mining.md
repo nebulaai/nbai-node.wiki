@@ -10,14 +10,19 @@ NOTE: Ensure your blockchain is fully synchronised with the main chain before st
 
 When you start up your NBAI node with gnbai it is not mining by default. To start it in mining mode, you use the --mine command line option. The -minerthreads parameter can be used to set the number parallel mining threads (defaulting to the total number of processor cores).
 
-_gnbai --mine --minerthreads=4_
+
+        gnbai --mine --minerthreads=4
 
 You can also start and stop CPU mining at runtime using the console. miner.start takes an optional parameter for the number of miner threads.
 
-> miner.start(8)
-true
-> miner.stop()
-true
+
+        > miner.start(8)
+
+        true
+
+        > miner.stop()
+
+        true
 
 Note that mining for real ether only makes sense if you are in sync with the network (since you mine on top of the consensus block). Therefore the eth blockchain downloader/synchroniser will delay mining until syncing is complete, and after that mining automatically starts unless you cancel your intention with miner.stop().
 
@@ -25,18 +30,22 @@ In order to earn ether you must have your nbaibase (or coinbase) address set. Th
 
 You can set your nbaibase on the command line:
 
-gnbai --nbaibase 1 --mine  2>> gnbai.log // 1 is index: second account by creation order OR
-gnbai --nbaibase '0xa4d8e9cae4d04b093aac82e6cd355b6b963fb7ff' --mine 2>> gnbai.log
+
+        gnbai --nbaibase 1 --mine  2>> gnbai.log // 1 is index: second account by creation order OR
+
+        gnbai --nbaibase '0xa4d8e9cae4d04b093aac82e6cd355b6b963fb7ff' --mine 2>> gnbai.log
 
 You can reset your nbaibase on the console too:
 
-miner.setnbaibase(eth.accounts[2])
+
+        miner.setnbaibase(eth.accounts[2])
 
 Note that your nbaibase does not need to be an address of a local account, just an existing one.
 
 There is an option to add extra Data (32 bytes only) to your mined blocks. By convention this is interpreted as a unicode string, so you can set your short vanity tag.
 
-miner.setExtra("0")
+
+        miner.setExtra("0")
 ...
 debug.printBlock(131805)
 BLOCK(be465b020fdbedc4063756f0912b5a89bbb4735bd1d1df84363e05ade0195cb1): Size: 531.00 B TD: 643485290485 {
@@ -54,19 +63,26 @@ See also this proposal
 
 You can check your hashrate with miner.hashrate, the result is in H/s (Hash operations per second).
 
-> miner.hashrate
-712000
+
+        > miner.hashrate
+
+        712000
 
 After you successfully mined some blocks, you can check the ether balance of your nbaibase account. Now assuming your nbaibase is a local account:
 
-> eth.getBalance(eth.coinbase).toNumber();
-'34698870000000' 
+
+        > eth.getBalance(eth.coinbase).toNumber();
+
+        '34698870000000' 
 
 In order to spend your earnings you will need to have this account unlocked.
 
-> personal.unlockAccount(eth.coinbase)
-Password
-true
+
+        > personal.unlockAccount(eth.coinbase)
+
+        Password
+
+        true
 
 You can check which blocks are mined by a particular miner (address) with the following code snippet on the console:
 
@@ -96,9 +112,9 @@ Mining success depends on the set block difficulty. Block difficulty dynamically
 
 # Building Ethminer for Ubuntu 16.04 or 16.10 (Xenial), Ubuntu 17.04 (Zesty) or later
 
-    First, install the required drivers for your video card:
+First, install the required drivers for your video card:
 
-        For NVidia, use:
+For NVidia, use:
 
         sudo apt install cuda-9-0
 
@@ -112,7 +128,7 @@ Mining success depends on the set block difficulty. Block difficulty dynamically
 
         apt-get install opencl-amdgpu-pro-icd
 
-    First, make sure the required packages on your system exist.
+First, make sure the required packages on your system exist.
 
     apt-get install cmake git mesa-common-dev
 
@@ -123,7 +139,7 @@ Mining success depends on the set block difficulty. Block difficulty dynamically
     mkdir ~/ethminer; cd ~/ethminer
     git clone https://github.com/ethereum-mining/ethminer .
 
-    Finally, build it (command's take some time, so be patient):
+Finally, build it (command's take some time, so be patient):
 
         For AMD, use:
         git submodule update --init --recursive
@@ -141,6 +157,6 @@ Mining success depends on the set block difficulty. Block difficulty dynamically
 
         sudo cmake --build .
 
-    Optionally you can install as an executable:
+Optionally you can install as an executable:
 
     sudo make install
