@@ -156,7 +156,7 @@ sudo make install
 ## Mining With Mining Pool
 Using http://aegispool.org as a sampple
 
-1. Down load etherminer most recent release here
+##  Down load etherminer most recent release here
 ```
 https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
 ```
