@@ -169,17 +169,25 @@ https://github.com/nebulaai/nbai-node/releases
 
 Download gnbai_windows_10.exe
 
+
 open cmd
+
 ```
 c:\user\nbai>"gnbai_windows_10.exe" -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
 ```
-
-Download etherminer most recent release here
+Download etherminer 
 
 https://github.com/ethereum-mining/ethminer/releases/download/v0.16.1/ethminer-0.16.1-windows-amd64.zip
+
+unzip the file get the ethminer under bin
+
+open cmd
+cd to the bin folder
+
 ```
-./ethminer -U -P  http://127.0.0.1:8081
+c:\user\nbai\bin> ethminer.exe  http://127.0.0.1:8081
 ```
+
 
 * In Ubuntu
 
