@@ -224,7 +224,7 @@ https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
 ```
 Linux:
 ```
-./ethminer -U -P stratum1+tcp://<your public key start with 0x>@aegispool.org:8008
+./ethminer -U -P --farm-recheck 200 stratum1+tcp://<your public key start with 0x>@aegispool.org:8008
 ```
 ## Check your mining account
 
