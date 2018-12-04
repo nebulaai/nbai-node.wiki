@@ -30,8 +30,8 @@ unzip the file and get the ethminer under bin
 open cmd
 cd to the bin folder
 
-c:\user\nbai\bin> ethminer.exe  http://127.0.0.1:8081
-```
+`c:\user\nbai\bin> ethminer.exe  http://127.0.0.1:8081`
+
 
 ## Ubuntu 16.04
 
