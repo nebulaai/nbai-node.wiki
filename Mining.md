@@ -6,15 +6,14 @@ http://wallet.nbai.io
 
 [Warning] Please remember your public key and store your keystore safely.
 
-### Running a node local
-Download nbai node here
 
-`https://github.com/nebulaai/nbai-node/releases `
 
 ### Windows
-#### Running a local node
-Download gnbai_windows_10.exe
+#### Start a local node
+Download nbai node here(Please choose the latest version)
+`https://github.com/nebulaai/nbai-node/releases `
 
+Choose gnbai_windows_10.exe
 open cmd
 
 ```
@@ -33,14 +32,14 @@ cd to the bin folder
 
 ### Ubuntu
 
-Start a localhost
+Start a local node(Please choose the latest version)
 
 ```
 wget https://github.com/nebulaai/nbai-node/releases/download/v0.0.1/gnbai_ubuntu_16.04LTS
 chmod +x gnbai_ubuntu_16.04LTS
 ./gnbai_ubuntu_16.04LTS -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
 ```
-## Run ethminer in solo mode
+### Start ethminer
 
 Download etherminer most recent release here
 
@@ -49,11 +48,11 @@ https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
 ./ethminer -U -P  http://127.0.0.1:8081
 ```
 
-### Mining With Mining Pool
+## Mining With Mining Pool
 
 Using http://aegispool.org as an example
 
-####  Generate your wallet 
+###  Generate your wallet 
 
 http://wallet.nbai.io
 
@@ -67,7 +66,7 @@ Linux:
 ```
 ./ethminer -U -P --farm-recheck 200 stratum1+tcp://<your public key start with 0x>@aegispool.org:8008
 ```
-#### Check your mining account
+### Check your mining account
 
 ```
 http://aegispool.org/#/account/<your public key start with 0x>
