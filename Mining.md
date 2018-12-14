@@ -71,7 +71,20 @@ Linux:
 ```
 http://aegispool.org/#/account/<your public key start with 0x>
 ```
+If you are using claymore, please use the following command
 
+$ vim start_only_eth.bash
+
+```
+export GPU_FORCE_64BIT_PTR=0
+export GPU_MAX_HEAP_SIZE=100
+export GPU_USE_SYNC_OBJECTS=1
+export GPU_MAX_ALLOC_PERCENT=100
+export GPU_SINGLE_ALLOC_PERCENT=100
+
+./ethdcrminer64 -epool aegispool.org:8008 -ejobtimeout -allcoins 1 -mode 1 -ewal <wallet address start with0x>
+```
+$./start_only_eth.bash
 # CPU Mining
 
 At Frontier, the first release of NBAI, you'll just need a) a GPU and b) an NBAI client, gnbai. CPU mining will be possible but too inefficient to hold any value.
