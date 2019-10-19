@@ -37,7 +37,7 @@ Start a local node(Please choose the latest version)
 ```
 wget https://github.com/nebulaai/nbai-node/releases/download/0.0.2/gnbai-0.0.2-ubuntu
 chmod +x gnbai-0.0.2-ubuntu
-./gnbai_ubuntu_16.04LTS -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
+./gnbai-0.0.2-ubuntu -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
 ```
 ### Start ethminer
 
