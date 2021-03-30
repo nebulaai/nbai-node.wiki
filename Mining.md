@@ -13,11 +13,12 @@ http://wallet.nbai.io
 Download nbai node here(Please choose the latest version)
 `https://github.com/nebulaai/nbai-node/releases `
 
-Choose gnbai_windows_10.exe
+Choose gnbai-v1.0.0-windows.zip
+
 open cmd
 
 ```
-c:\user\nbai>"gnbai_windows_10.exe" -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
+c:\user\nbai>"gnbai-v1.0.0-windows" -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
 ```
 
 #### Download etherminer 
@@ -35,9 +36,10 @@ cd to the bin folder
 Start a local node(Please choose the latest version)
 
 ```
-wget https://github.com/nebulaai/nbai-node/releases/download/0.0.2/gnbai-0.0.2-ubuntu
-chmod +x gnbai-0.0.2-ubuntu
-./gnbai-0.0.2-ubuntu -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
+wget https://github.com/nebulaai/nbai-node/releases/download/v1.0.0/gnbai-v1.0.0-ubuntu.tar.gz
+tar -xzvf gnbai-v1.0.0-ubuntu.tar.gz
+chmod +x gnbai-v1.0.0-ubuntu
+./gnbai-v1.0.0-ubuntu -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
 ```
 ### Start ethminer
 
