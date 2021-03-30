@@ -43,9 +43,9 @@ chmod +x gnbai-0.0.2-ubuntu
 
 Download etherminer most recent release here
 
-https://github.com/ethereum-mining/ethminer/releases/tag/v0.16.1
+https://github.com/ethereum-mining/ethminer/releases/tag/v0.18.0
 ```
-./ethminer -U -P  http://127.0.0.1:8081
+./ethminer -U -P getwork://127.0.0.1:8081
 ```
 
 ## Mining With Mining Pool
