@@ -241,4 +241,18 @@ Optionally you can install as an executable:
 ```
 sudo make install
 ```
+# FAQ
 
+Q:  I cannot sync up the node
+
+A: You can manually add the peers
+```
+./gnbai-v1.0.0-ubuntu attach ./node1/geth.ipc
+```
+After enter the terminal, please enter:
+
+```
+admin.addPeer("enode://609ef69eace9793125a284d178a362d8f53d83591537f582c2c2b73ce42dca69ba371d4d253ef300efee1ae81b666a0dfc29d47ef5536e7713d1f47ee85c0fd6@18.215.32.172:30332");
+admin.addPeer("enode://61e8a477bdb61e09fc10f43a0a9a139f73282d04ea8f8b4bf341694cc1abb26fdea732dddf1e2d25bb76794edecd5d901d1512c7604dd1279faf78737b3c54fd@18.211.182.244:30332");
+
+```
