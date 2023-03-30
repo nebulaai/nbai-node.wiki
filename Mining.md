@@ -68,7 +68,9 @@ unzip the code, in the fold, create a script, **nbai-aegispool.sh**
 #!/bin/sh
 ./t-rex -c config.txt
 ```
-edit config.txt
+copy  **config_example** to  **config.txt**
+
+[config.txt](https://github.com/nebulaai/nbai-node/files/11115678/config.txt)
 
 ```
   "pools": [
