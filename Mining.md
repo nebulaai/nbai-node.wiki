@@ -80,6 +80,9 @@ edit config.txt
     }
   ],
 
+// Name of mining algorithm. You can see available names at the top of the help file.
+  "algo": "ethash",
+
 ```
 save it.
 
