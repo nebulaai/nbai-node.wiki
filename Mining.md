@@ -36,10 +36,9 @@ cd to the bin folder
 Start a local node(Please choose the latest version)
 
 ```
-wget https://github.com/nebulaai/nbai-node/releases/download/v1.0.0/gnbai-v1.0.0-ubuntu.tar.gz
-tar -xzvf gnbai-v1.0.0-ubuntu.tar.gz
-chmod +x gnbai-v1.0.0-ubuntu
-./gnbai-v1.0.0-ubuntu -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
+wget https://github.com/nebulaai/nbai-node/releases/download/v1.1.0/gnbai-linux-amd64-1.1.0
+chmod +x gnbai-linux-amd64-1.1.0
+./gnbai-linux-amd64-1.1.0 -rpcaddr 127.0.0.1 --rpcport 8081 --rpc --mine --nbaibase <your wallet address>
 ```
 ### Start ethminer
 
