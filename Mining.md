@@ -102,7 +102,7 @@ Q:  I cannot sync up the node
 
 A: You can manually add the peers
 ```
-./gnbai-v1.0.0-ubuntu attach ./node1/geth.ipc
+./gnbai-linux-amd64-1.1.0 attach ./node1/geth.ipc
 ```
 After enter the terminal, please enter:
 
